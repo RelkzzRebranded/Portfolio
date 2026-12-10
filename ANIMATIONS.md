@@ -1,3 +1,11 @@
+# CUSTOM RIGS
+<img width="260" height="229" alt="blender_9kEoy1c6Ih" src="https://github.com/user-attachments/assets/06037472-f5aa-4871-abdb-d5d6f3de9c8d" />
+<img width="221" height="191" alt="blender_2POaKbNic2" src="https://github.com/user-attachments/assets/24881636-631e-4a92-8243-8e1c8fc99e94" />
+<img width="148" height="194" alt="blender_GfHnGVxZQp" src="https://github.com/user-attachments/assets/c00e4ac2-293b-43c1-8348-db4f769ed67c" />
+<img width="135" height="204" alt="blender_RSwTbQzIrK" src="https://github.com/user-attachments/assets/965a12ff-6cb9-4da2-9eb5-41d44e7fbfc5" />
+<img width="149" height="263" alt="blender_vJHSFwFiRT" src="https://github.com/user-attachments/assets/24a9e0f7-d26b-4d9e-862f-42f53f4af22e" />
+
+
 # GUN VIEWMODELS
 https://github.com/user-attachments/assets/e70bbf57-3377-432b-a49f-888ae921736a
 
