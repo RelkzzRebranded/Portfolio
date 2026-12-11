@@ -1,6 +1,6 @@
 # Relkzz (AlcoJus)
 ## Game Scripter | Solo Developer
-- Luau • Gameplay Programming
+- Luau 
 ## About Me
 I'm a solo Roblox developer specializing in Luau scripting.
 I have experience implementing gameplay mechanics and functional user interfaces.
