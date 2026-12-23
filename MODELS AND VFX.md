@@ -1,3 +1,8 @@
+# SKINNED MESH RIGGING
+
+https://github.com/user-attachments/assets/b9253618-8b69-458c-9aa5-77b7334ae74f
+<img width="671" height="358" alt="image" src="https://github.com/user-attachments/assets/f73b30f7-0f47-4a37-b4bd-78b5849dd08d" />
+
 # CHARACTERS
 <img width=32.9% src="https://i.imgur.com/ElEpxoO.png"><img width=32.9% src="https://i.imgur.com/8nuM2pz.png">
 # GUNS
